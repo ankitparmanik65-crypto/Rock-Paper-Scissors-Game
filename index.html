@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+<title>Rock Paper Scissors</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="game-container">
+    <div class="top-bar">
+      <span class="badge">🎮 GAME</span>
+      <button id="themeBtn" class="icon-btn" aria-label="Toggle theme">🌙</button>
+    </div>
+ 
+    <h1>Rock Paper Scissors</h1>
+    <p class="subtitle">First to 5 points wins!</p>
+ 
+    <div class="difficulty-select" id="difficultySelect">
+      <button class="diff-btn" data-difficulty="easy">Easy</button>
+      <button class="diff-btn active" data-difficulty="medium">Medium</button>
+      <button class="diff-btn" data-difficulty="hard">Hard</button>
+    </div>
+ 
+    <div class="score-board">
+      <div class="score-card">
+        <span class="score-label">YOU</span>
+        <span id="playerScore">0</span>
+      </div>
+      <div class="vs">VS</div>
+      <div class="score-card">
+        <span class="score-label">COMPUTER</span>
+        <span id="computerScore">0</span>
+      </div>
+    </div>
+ 
+    <div class="battle-area">
+      <div class="player-side">
+        <div class="choice-icon" id="playerIcon">❔</div>
+        <p>You</p>
+      </div>
+ 
+      <div class="versus-text">VS</div>
+ 
+      <div class="player-side">
+        <div class="choice-icon" id="computerIcon">❔</div>
+        <p>Computer</p>
+      </div>
+    </div>
+ 
+    <div class="result" id="result">Choose your move!</div>
+ 
+    <div class="choices">
+      <button class="choice-btn" onclick="playGame('rock')">
+        <span>✊🏻</span>
+        <small>Rock</small>
+      </button>
+ 
+      <button class="choice-btn" onclick="playGame('paper')">
+        <span>🖐🏻</span>
+        <small>Paper</small>
+      </button>
+ 
+      <button class="choice-btn" onclick="playGame('scissors')">
+        <span>✌🏻</span>
+        <small>Scissors</small>
+      </button>
+    </div>
+ 
+    <div class="round-info">
+      <span id="roundText">Round: 0</span>
+      <span id="streakText">🔥 Streak: 0</span>
+    </div>
+ 
+    <button id="resetBtn" class="reset-btn">🔄 Reset Game</button>
+ 
+    <div class="winner-message" id="winnerMessage"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
